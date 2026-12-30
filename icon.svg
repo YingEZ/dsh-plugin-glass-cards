@@ -1,6 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Flat plugin cards">
-  <rect x="10" y="12" width="44" height="12" rx="4" fill="#1f6feb"/>
-  <rect x="10" y="28" width="30" height="8" rx="4" fill="#8a5cf6" opacity="0.75"/>
-  <rect x="10" y="40" width="36" height="8" rx="4" fill="#0e8a6a" opacity="0.75"/>
-  <rect x="46" y="44" width="8" height="8" rx="4" fill="#c2690a"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Frosted-glass plugin cards">
+  <defs>
+    <linearGradient id="bgGrad" x1="20" y1="10" x2="490" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#07112B"/>
+      <stop offset="0.5" stop-color="#13245C"/>
+      <stop offset="1" stop-color="#37196F"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="0.75" stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.46" r="0.72">
+      <stop offset="0.5" stop-color="#020617" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0.5"/>
+    </radialGradient>
+    <linearGradient id="cardSheen" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="tileBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="tileViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8B4FE"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="tileMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#86EFAC"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="tileShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurLg" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="blurMd" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="frost" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <filter id="shadow" x="-25%" y="-40%" width="150%" height="190%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <filter id="sparkGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="round">
+      <rect width="512" height="512" rx="116"/>
+    </clipPath>
+    <clipPath id="clip1">
+      <rect x="76" y="96" width="352" height="96" rx="30" transform="rotate(-3 252 144)"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="80" y="208" width="352" height="96" rx="30"/>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="84" y="320" width="352" height="96" rx="30" transform="rotate(3 260 368)"/>
+    </clipPath>
+    <g id="bg" clip-path="url(#round)">
+      <rect width="512" height="512" fill="url(#bgGrad)"/>
+      <circle cx="440" cy="50" r="210" fill="#0EA5E9" opacity="0.55" filter="url(#blurLg)"/>
+      <circle cx="40" cy="480" r="250" fill="#7C3AED" opacity="0.62" filter="url(#blurLg)"/>
+      <circle cx="470" cy="470" r="180" fill="#DB2777" opacity="0.34" filter="url(#blurLg)"/>
+      <circle cx="110" cy="110" r="130" fill="#22D3EE" opacity="0.28" filter="url(#blurLg)"/>
+      <rect x="-180" y="120" width="880" height="120" fill="url(#ribbon)" opacity="0.5" transform="rotate(-27 256 256)" filter="url(#blurMd)"/>
+      <rect x="-120" y="330" width="760" height="70" fill="#60A5FA" opacity="0.22" transform="rotate(-27 256 256)" filter="url(#blurMd)"/>
+      <rect width="512" height="512" fill="url(#vig)"/>
+    </g>
+    <path id="spark" d="M 0 -26 C 3 -9 9 -3 26 0 C 9 3 3 9 0 26 C -3 9 -9 3 -26 0 C -9 -3 -3 -9 0 -26 Z"/>
+  </defs>
+
+  <use href="#bg"/>
+
+  <!-- soft centre glow behind the cards -->
+  <circle cx="256" cy="256" r="200" fill="#60A5FA" opacity="0.13" filter="url(#blurLg)"/>
+
+  <!-- card 1: blue plugin, toggle off -->
+  <g filter="url(#shadow)">
+    <g clip-path="url(#clip1)">
+      <use href="#bg" filter="url(#frost)"/>
+      <rect width="512" height="512" fill="#ffffff" opacity="0.14"/>
+    </g>
+  </g>
+  <g transform="translate(76 96) rotate(-3 176 48)">
+    <rect x="0" y="0" width="352" height="96" rx="30" fill="url(#cardSheen)"/>
+    <rect x="0" y="0" width="352" height="96" rx="30" fill="none" stroke="url(#edge)" stroke-width="2"/>
+    <rect x="26" y="22" width="52" height="52" rx="16" fill="url(#tileBlue)"/>
+    <rect x="26" y="22" width="52" height="52" rx="16" fill="url(#tileShine)"/>
+    <use href="#spark" transform="translate(52 48) scale(0.6)" fill="#ffffff" opacity="0.92"/>
+    <rect x="98" y="28" width="148" height="14" rx="7" fill="#ffffff" fill-opacity="0.82"/>
+    <rect x="98" y="54" width="96" height="10" rx="5" fill="#ffffff" fill-opacity="0.38"/>
+    <rect x="280" y="35" width="48" height="26" rx="13" fill="#ffffff" fill-opacity="0.2"/>
+    <circle cx="293" cy="48" r="9" fill="#ffffff" fill-opacity="0.82"/>
+  </g>
+
+  <!-- card 2: violet plugin, toggle on -->
+  <g filter="url(#shadow)">
+    <g clip-path="url(#clip2)">
+      <use href="#bg" filter="url(#frost)"/>
+      <rect width="512" height="512" fill="#ffffff" opacity="0.17"/>
+    </g>
+  </g>
+  <g transform="translate(80 208)">
+    <rect x="0" y="0" width="352" height="96" rx="30" fill="url(#cardSheen)"/>
+    <rect x="0" y="0" width="352" height="96" rx="30" fill="none" stroke="url(#edge)" stroke-width="2.4"/>
+    <rect x="26" y="22" width="52" height="52" rx="16" fill="url(#tileViolet)"/>
+    <rect x="26" y="22" width="52" height="52" rx="16" fill="url(#tileShine)"/>
+    <use href="#spark" transform="translate(52 48) scale(0.66)" fill="#ffffff" opacity="0.95"/>
+    <rect x="98" y="28" width="148" height="14" rx="7" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="98" y="54" width="96" height="10" rx="5" fill="#ffffff" fill-opacity="0.44"/>
+    <rect x="280" y="35" width="48" height="26" rx="13" fill="#ffffff" fill-opacity="0.3"/>
+    <circle cx="315" cy="48" r="9" fill="#ffffff" fill-opacity="0.95"/>
+  </g>
+
+  <!-- card 3: mint plugin, toggle off -->
+  <g filter="url(#shadow)">
+    <g clip-path="url(#clip3)">
+      <use href="#bg" filter="url(#frost)"/>
+      <rect width="512" height="512" fill="#ffffff" opacity="0.13"/>
+    </g>
+  </g>
+  <g transform="translate(84 320) rotate(3 176 48)">
+    <rect x="0" y="0" width="352" height="96" rx="30" fill="url(#cardSheen)"/>
+    <rect x="0" y="0" width="352" height="96" rx="30" fill="none" stroke="url(#edge)" stroke-width="2"/>
+    <rect x="26" y="22" width="52" height="52" rx="16" fill="url(#tileMint)"/>
+    <rect x="26" y="22" width="52" height="52" rx="16" fill="url(#tileShine)"/>
+    <use href="#spark" transform="translate(52 48) scale(0.58)" fill="#ffffff" opacity="0.92"/>
+    <rect x="98" y="28" width="148" height="14" rx="7" fill="#ffffff" fill-opacity="0.78"/>
+    <rect x="98" y="54" width="96" height="10" rx="5" fill="#ffffff" fill-opacity="0.34"/>
+    <rect x="280" y="35" width="48" height="26" rx="13" fill="#ffffff" fill-opacity="0.2"/>
+    <circle cx="293" cy="48" r="9" fill="#ffffff" fill-opacity="0.82"/>
+  </g>
+
+  <!-- glassy sparkles -->
+  <use href="#spark" transform="translate(444 66) scale(0.82)" fill="#ffffff" opacity="0.95" filter="url(#sparkGlow)"/>
+  <use href="#spark" transform="translate(470 106) scale(0.3)" fill="#ffffff" opacity="0.8"/>
+  <circle cx="417" cy="102" r="2.6" fill="#ffffff" opacity="0.65"/>
+
+  <!-- outer hairline -->
+  <rect x="2" y="2" width="508" height="508" rx="114" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="3"/>
 </svg>

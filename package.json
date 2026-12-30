@@ -4,6 +4,14 @@
   "description": "Frosted-glass plugin cards for DeepSeek Harness: re-skins the plugin lists, plugin market entries and their code chips to match the menu glass material.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YingEZ/dsh-plugin-glass-cards.git"
+  },
+  "homepage": "https://github.com/YingEZ/dsh-plugin-glass-cards#readme",
+  "bugs": {
+    "url": "https://github.com/YingEZ/dsh-plugin-glass-cards/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
