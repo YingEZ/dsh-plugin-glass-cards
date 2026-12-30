@@ -19,13 +19,13 @@
                                             "en":  "Frosted-glass surface for plugin cards, plugin market entries and code chips in the plugin pages.",
                                             "zh":  "给设置里的插件卡片、插件市场条目和详情里的代码文字换上菜单同款的毛玻璃表面。"
                                         },
-                        "icon":  "icon.svg",
+                        "icon":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZsYXQgcGx1Z2luIGNhcmRzIj4KICA8cmVjdCB4PSIxMCIgeT0iMTIiIHdpZHRoPSI0NCIgaGVpZ2h0PSIxMiIgcng9IjQiIGZpbGw9IiMxZjZmZWIiLz4KICA8cmVjdCB4PSIxMCIgeT0iMjgiIHdpZHRoPSIzMCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhhNWNmNiIgb3BhY2l0eT0iMC43NSIvPgogIDxyZWN0IHg9IjEwIiB5PSI0MCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjMGU4YTZhIiBvcGFjaXR5PSIwLjc1Ii8+CiAgPHJlY3QgeD0iNDYiIHk9IjQ0IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2MyNjkwYSIvPgo8L3N2Zz4K",
                         "versions":  [
                                          {
-                                             "publishTimestamp":  1798642316,
+                                             "publishTimestamp":  1798644037,
                                              "source":  {
                                                             "url":  "https://github.com/YingEZ/dsh-plugin-glass-cards",
-                                                            "commit":  "9ce69cb9ebbc53b42ee42362b70a077464857159",
+                                                            "commit":  "bd95487fcf7c15000c0bb9399713535dc8cab5de",
                                                             "type":  "git"
                                                         },
                                              "version":  "1.0.0"
