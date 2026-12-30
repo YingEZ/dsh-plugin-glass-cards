@@ -6,8 +6,8 @@ Frosted-glass plugin cards for DeepSeek Harness.
 
 - Gives the plugin entries in **Plugins** (installed, built-in and experimental) and the
   **Discover** tab the same glass material the host menus use: translucent fill
-  (`--dsw-specific-menu`), background blur (`--dsw-menu-backdrop-filter`) and a hairline
-  border.
+  (`--dsw-specific-menu`), background blur (`--dsw-menu-backdrop-filter`), a soft top
+  sheen, a brighter hairline rim and a gentle layered shadow.
 - Clears solid inline-code / identifier backgrounds inside plugin pages, Discover details
   and the install build-approval list — including backgrounds added by third-party themes —
   so component ids and package names sit directly on the page.
@@ -51,7 +51,8 @@ MIT
 给 DeepSeek Harness 的插件页和发现页换上菜单同款的毛玻璃表面。
 
 - **插件** 页（已安装、内置和实验性条目）和 **发现** 标签页里的插件卡片，统一使用宿主的毛玻璃材质：
-  `--dsw-specific-menu` 半透明底色、`--dsw-menu-backdrop-filter` 背景模糊、一圈细边。
+  `--dsw-specific-menu` 半透明底色、`--dsw-menu-backdrop-filter` 背景模糊，再叠一层顶部柔光、
+  更清楚的细边和柔和的层次阴影。
 - 去掉插件页、发现页详情和安装审批列表里代码与标识文字的实心背景框（包括第三方主题加的背景），
   让包名和组件 id 直接落在页面上。
 - 纯 Client 插件，没有依赖，只注入一份样式表。
