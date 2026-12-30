@@ -1,6 +1,6 @@
 # dsh-plugin-glass-cards
 
-Frosted-glass plugin cards for DeepSeek Harness. · [中文说明](README.zh.md)
+Frosted-glass plugin cards for DeepSeek Harness.
 
 ## What it does
 
