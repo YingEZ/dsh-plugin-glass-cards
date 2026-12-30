@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-glass-cards",
-  "version": "1.0.0",
-  "description": "Frosted-glass plugin cards for DeepSeek Harness: re-skins the plugin lists, plugin market entries and their code chips to match the menu glass material.",
+  "version": "1.0.1",
+  "description": "Frosted-glass plugin cards for DeepSeek Harness: re-skins the plugin entries in Plugins and Discover to match the menu glass material, and clears solid inline-code backgrounds on plugin pages.",
   "type": "module",
   "license": "MIT",
   "repository": {

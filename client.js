@@ -1,7 +1,7 @@
 /**
- * Client half: give the plugin lists in Settings → Plugins and the plugin
- * market the same frosted-glass surface the menus use, and drop the solid
- * inline-code backgrounds that appear inside those lists.
+ * Client half: give the plugin entries in the Plugins page and the Discover
+ * tab the same frosted-glass surface the menus use, and drop the solid
+ * inline-code backgrounds that appear inside plugin pages.
  *
  * The host already defines the glass material as two variables:
  * `--dsw-specific-menu` (translucent fill) and `--dsw-menu-backdrop-filter`
@@ -19,11 +19,13 @@ window.__ModuleLoader__?.load?.({
   id: 'dsh-plugin-glass-cards',
   factory() {
     const CSS = `
-/* 1. Plugin cards in the plugin settings pages and the plugin market */
-li[data-plugin-package],
-li[data-plugin-item],
-li[data-plugin-entry],
-li[data-market-entry] {
+/* 1. Plugin entries in the Plugins page and cards in Discover.
+   The list has been rendered as both block elements and list items across
+   DSH releases, so key on the published data attributes, not a tag name. */
+[data-plugin-package],
+[data-plugin-item],
+[data-plugin-entry],
+[data-market-entry] {
   background: var(--dsw-specific-menu, rgba(20, 24, 32, 0.72)) !important;
   -webkit-backdrop-filter: var(--dsw-menu-backdrop-filter, blur(40px) saturate(150%)) !important;
   backdrop-filter: var(--dsw-menu-backdrop-filter, blur(40px) saturate(150%)) !important;
@@ -32,18 +34,11 @@ li[data-market-entry] {
   box-shadow: none !important;
 }
 
-li[data-plugin-package]:hover,
-li[data-plugin-item]:hover,
-li[data-plugin-entry]:hover,
-li[data-market-entry]:hover {
+[data-plugin-package]:hover,
+[data-plugin-item]:hover,
+[data-plugin-entry]:hover,
+[data-market-entry]:hover {
   background: color-mix(in srgb, var(--dsw-specific-menu, rgba(20, 24, 32, 0.72)) 88%, var(--dsw-alias-label-primary, #ffffff)) !important;
-}
-
-li[data-plugin-package] > *,
-li[data-plugin-item] > *,
-li[data-plugin-entry] > *,
-li[data-market-entry] > * {
-  background-color: transparent !important;
 }
 
 /* 2. The enable highlight ring keeps a soft glass edge instead of a solid one */
