@@ -1,0 +1,4 @@
+# Bundle patch: one Client-only row. The Host half is a no-op.
+- insert:
+    - id: glass-plugin-cards
+      name: 'dsh-plugin-glass-cards'

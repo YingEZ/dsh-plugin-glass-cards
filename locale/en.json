@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Glass plugin cards",
+    "description": "Gives the plugin cards in Settings → Plugins and the plugin market the same frosted-glass surface the menus use: translucent fill, background blur and a hairline border. Code and identifier text inside plugin pages loses its solid background boxes. Turn the plugin off to restore the stock look."
+  }
+}

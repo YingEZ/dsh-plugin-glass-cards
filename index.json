@@ -1,0 +1,40 @@
+{
+    "title":  {
+                  "en":  "Community DSH plugins",
+                  "zh":  "DSH 社区插件"
+              },
+    "format":  1,
+    "description":  {
+                        "en":  "Frosted-glass plugin cards and other small UI plugins for DeepSeek Harness.",
+                        "zh":  "DeepSeek Harness 的小型界面插件，比如毛玻璃插件卡片。"
+                    },
+    "plugins":  [
+                    {
+                        "homepage":  "https://github.com/YingEZ/dsh-plugin-glass-cards#readme",
+                        "name":  "dsh-plugin-glass-cards",
+                        "repository":  {
+                                           "url":  "https://github.com/YingEZ/dsh-plugin-glass-cards"
+                                       },
+                        "description":  {
+                                            "en":  "Frosted-glass surface for plugin cards, plugin market entries and code chips in the plugin pages.",
+                                            "zh":  "给设置里的插件卡片、插件市场条目和详情里的代码文字换上菜单同款的毛玻璃表面。"
+                                        },
+                        "icon":  "icon.svg",
+                        "versions":  [
+                                         {
+                                             "publishTimestamp":  1798642316,
+                                             "source":  {
+                                                            "url":  "https://github.com/YingEZ/dsh-plugin-glass-cards",
+                                                            "commit":  "4df1a3df2896dfae437ed82ca24e88202216ba3e",
+                                                            "type":  "git"
+                                                        },
+                                             "version":  "1.0.0"
+                                         }
+                                     ],
+                        "title":  {
+                                      "en":  "Glass plugin cards",
+                                      "zh":  "插件卡片毛玻璃"
+                                  }
+                    }
+                ]
+}
